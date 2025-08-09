@@ -1,0 +1,7 @@
+one:
+  name: Gandalf
+  script: one
+
+two:
+  name: Luke Skywalker
+  script: two

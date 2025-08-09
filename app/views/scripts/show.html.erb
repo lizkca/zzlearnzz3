@@ -1,0 +1,22 @@
+<h1><%= @script.title %></h1>
+
+<p>
+  <strong>Description:</strong>
+  <%= @script.description %>
+</p>
+
+<h2>Characters</h2>
+<ul>
+  <% @script.characters.each do |character| %>
+    <li>
+      <strong><%= character.name %></strong>
+      <ul>
+        <% character.lines.order(:order).each do |line| %>
+          <li><%= line.content %></li>
+        <% end %>
+      </ul>
+    </li>
+  <% end %>
+</ul>
+
+<%= link_to 'Back', scripts_path %>

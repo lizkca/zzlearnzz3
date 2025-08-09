@@ -1,0 +1,11 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  content: "A wizard is never late, Frodo Baggins. Nor is he early. He arrives precisely when he means to."
+  order: 1
+  character: one
+
+two:
+  content: "I find your lack of faith disturbing."
+  order: 1
+  character: two
